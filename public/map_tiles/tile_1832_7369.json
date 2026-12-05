@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[73.6990152,18.3275543]},"properties":{"amenity":"animal_shelter","name":"Gothaa"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[73.6970446,18.3272604]},"properties":{"amenity":"place_of_worship","name":"Mandir"}}]}

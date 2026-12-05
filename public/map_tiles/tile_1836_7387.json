@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"LineString","coordinates":[[73.8702499,18.3626301],[73.8698601,18.362625],[73.8693129,18.3625895]]},"properties":{"highway":"service","source":"maxar"}}]}
